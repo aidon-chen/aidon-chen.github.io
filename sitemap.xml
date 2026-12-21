@@ -20,6 +20,24 @@
   </url>
   
   <url>
+    <loc>https://aidon-chen.github.io/categories/index.html</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/gallery/index.html</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://aidon-chen.github.io/2026/07/20/github-pages-hexo-butterfly-deploy/</loc>
     
     <lastmod>2026-12-21</lastmod>
@@ -128,25 +146,7 @@
   </url>
   
   <url>
-    <loc>https://aidon-chen.github.io/2026/08/27/mp-task-dispatch-why/</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://aidon-chen.github.io/2026/11/03/study-workbench-frontend/</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/2026/10/30/teci-arm-reach-diagnosis/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -164,7 +164,16 @@
   </url>
   
   <url>
-    <loc>https://aidon-chen.github.io/2026/11/04/teci-iteration-workflow/</loc>
+    <loc>https://aidon-chen.github.io/2026/08/27/mp-task-dispatch-why/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/2026/10/30/teci-arm-reach-diagnosis/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -174,6 +183,15 @@
   
   <url>
     <loc>https://aidon-chen.github.io/2026/10/09/teci-embodied-inspection-overview/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/2026/11/04/teci-iteration-workflow/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -201,24 +219,6 @@
   
   <url>
     <loc>https://aidon-chen.github.io/about/index.html</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/categories/index.html</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/gallery/index.html</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -328,6 +328,27 @@
   </url>
   
   <url>
+    <loc>https://aidon-chen.github.io/tags/%E6%BC%94%E7%A4%BA/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/tags/%E5%A4%9A%E5%AA%92%E4%BD%93/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/tags/Markdown/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://aidon-chen.github.io/tags/%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -357,27 +378,6 @@
   
   <url>
     <loc>https://aidon-chen.github.io/tags/%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/%E6%BC%94%E7%A4%BA/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/%E5%A4%9A%E5%AA%92%E4%BD%93/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/Markdown/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -615,6 +615,27 @@
   </url>
   
   <url>
+    <loc>https://aidon-chen.github.io/tags/SQLite/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/tags/Node-js/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/tags/AI-%E8%AF%84%E5%88%86/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://aidon-chen.github.io/tags/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -643,49 +664,7 @@
   </url>
   
   <url>
-    <loc>https://aidon-chen.github.io/tags/SQLite/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/Node-js/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/AI-%E8%AF%84%E5%88%86/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://aidon-chen.github.io/tags/%E6%9C%BA%E5%99%A8%E4%BA%BA/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidon-chen.github.io/tags/%E6%96%B9%E6%B3%95%E8%AE%BA/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -707,6 +686,27 @@
   
   <url>
     <loc>https://aidon-chen.github.io/tags/robosuite/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/tags/%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/tags/%E6%96%B9%E6%B3%95%E8%AE%BA/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -778,13 +778,6 @@
   </url>
   
   <url>
-    <loc>https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://aidon-chen.github.io/categories/%E6%8A%80%E6%9C%AF/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -792,7 +785,7 @@
   </url>
   
   <url>
-    <loc>https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E7%82%B9%E9%A4%90%E7%B3%BB%E7%BB%9F/</loc>
+    <loc>https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -800,6 +793,13 @@
   
   <url>
     <loc>https://aidon-chen.github.io/categories/%E5%89%8D%E7%AB%AF/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E7%82%B9%E9%A4%90%E7%B3%BB%E7%BB%9F/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -855,14 +855,14 @@
   </url>
   
   <url>
-    <loc>https://aidon-chen.github.io/categories/%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8/</loc>
+    <loc>https://aidon-chen.github.io/categories/%E5%89%8D%E7%AB%AF/%E5%B7%A5%E5%85%B7/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://aidon-chen.github.io/categories/%E5%89%8D%E7%AB%AF/%E5%B7%A5%E5%85%B7/</loc>
+    <loc>https://aidon-chen.github.io/categories/%E6%A0%A1%E5%9B%AD%E6%B4%BB%E5%8A%A8/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
