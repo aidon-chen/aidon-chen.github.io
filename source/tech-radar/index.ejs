@@ -1,0 +1,60 @@
+---
+title: 科技导航
+description: 追踪科技新闻、AI 智能体项目和热门论文。
+top_img: false
+aside: false
+comments: false
+---
+<%
+const groups = [
+  { title: '科技与 AI 新闻', sites: [
+    ['Techmeme', 'https://www.techmeme.com/', '浏览科技头条，对照多家媒体对同一事件的报道。', 'fa-newspaper'],
+    ['AI News Radar', 'https://news.learnprompt.pro/', '集中看 AI 行业动态，了解新模型和产品发布。', 'fa-broadcast-tower']
+  ] },
+  { title: '开源项目与论文', sites: [
+    ['Agents Radar', 'https://duanyytop.github.io/agents-radar/', '跟踪 AI 智能体项目，发现值得试用的开发工具。', 'fa-code-branch'],
+    ['Hugging Face Daily Papers', 'https://huggingface.co/papers', '按日期浏览 AI 论文，读摘要和社区讨论。', 'fa-book-open']
+  ] }
+]
+%>
+<style>
+#tech-radar { margin: 1.8em auto; max-width: 940px }
+#tech-radar section + section { margin-top: 2em }
+#tech-radar h2 { font-size: 1.25em; margin: 0 0 .8em; padding: 0 }
+#tech-radar h2::before { display: none }
+#tech-radar .sites { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px }
+#tech-radar a {
+  display: block; padding: 20px; border-radius: 12px;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent); color: var(--font-color);
+  text-decoration: none; transition: border-color .2s, background .2s;
+}
+#tech-radar a:hover, #tech-radar a:focus-visible {
+  border-color: var(--default-bg-color); background: color-mix(in srgb, var(--default-bg-color) 10%, transparent)
+}
+#tech-radar strong { display: flex; align-items: center; gap: 12px; font-size: 1.15em; line-height: 1.5 }
+#tech-radar i {
+  width: 36px; line-height: 36px; text-align: center; flex: none;
+  color: var(--default-bg-color); background: color-mix(in srgb, var(--default-bg-color) 10%, transparent); border-radius: 10px
+}
+#tech-radar .arrow { margin-left: auto; color: var(--default-bg-color) }
+#tech-radar small { display: block; font-size: 1em; margin-top: 12px; line-height: 1.8 }
+@media (max-width: 760px) {
+  #tech-radar .sites { grid-template-columns: 1fr }
+  #tech-radar a { padding: 16px }
+}
+</style>
+<div id="tech-radar">
+  <% for (const group of groups) { %>
+    <section>
+      <h2><%= group.title %></h2>
+      <div class="sites">
+        <% for (const [name, url, summary, icon] of group.sites) { %>
+          <a href="<%= url %>" target="_blank" rel="noopener noreferrer">
+            <strong><i class="fas <%= icon %>" aria-hidden="true"></i><%= name %><span class="arrow" aria-hidden="true">↗</span></strong>
+            <small><%= summary %></small>
+          </a>
+        <% } %>
+      </div>
+    </section>
+  <% } %>
+</div>

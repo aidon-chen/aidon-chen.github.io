@@ -12,6 +12,7 @@ menu:
   分类: /categories/ || fas fa-folder-open
   标签: /tags/ || fas fa-tags
   相册: /gallery/ || fas fa-images
+  科技导航: /tech-radar/ || fas fa-compass
   关于: /about/ || fas fa-heart
 
 # MathJax 数学公式
