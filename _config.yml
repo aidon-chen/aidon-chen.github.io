@@ -14,6 +14,11 @@ permalink_defaults:
 
 theme: butterfly
 
+# 跳过渲染，原样复制：Decap CMS 后台入口页须保持纯净 HTML，不得套主题布局
+skip_render:
+  - 'admin/**'
+  - 'admin/**/*'
+
 new_post_name: :title.md
 default_layout: post
 titlecase: false

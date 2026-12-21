@@ -1,0 +1,132 @@
+backend:
+  name: github
+  repo: aidon-chen/aidon-chen.github.io
+  branch: main
+  base_url: https://auth.aidon.net.cn
+  auth_endpoint: auth
+
+# 工作流模式：草稿存分支+PR，发布合并 main 才上线
+publish_mode: editorial_workflow
+
+# 图片直接存入 source/img，Hexo 构建时复制到 public/img
+media_folder: source/img
+public_folder: /img
+
+site_url: https://aidon.net.cn
+
+collections:
+  - name: posts
+    label: 文章
+    label_singular: 文章
+    folder: source/_posts
+    create: true
+    slug: "{{title}}"
+    preview_path: "{{year}}/{{month}}/{{day}}/{{title}}/"
+    fields:
+      - label: 标题
+        name: title
+        widget: string
+        required: true
+      - label: 日期
+        name: date
+        widget: datetime
+        default: "{{now}}"
+      - label: 更新时间
+        name: updated
+        widget: datetime
+        required: false
+      - label: 标签
+        name: tags
+        widget: list
+        allow_add: true
+        required: false
+      # 父子分类：列表顺序决定层级，第 1 项为父、后续为子
+      - label: 分类
+        name: categories
+        widget: list
+        allow_add: true
+        required: false
+      - label: 摘要
+        name: description
+        widget: text
+        required: false
+      - label: 关键词
+        name: keywords
+        widget: string
+        required: false
+      - label: 是否启用 LaTeX
+        name: mathjax
+        widget: boolean
+        default: false
+        required: false
+      - label: 是否启用评论
+        name: comments
+        widget: boolean
+        default: true
+        required: false
+      - label: 是否显示目录
+        name: toc
+        widget: boolean
+        default: true
+        required: false
+      - label: 正文
+        name: body
+        widget: markdown
+        required: true
+
+  # 子相册：每个相册生成 source/gallery/<slug>/index.md
+  # 用 filter 排除相册首页 index.md（它没有 layout: album）
+  - name: albums
+    label: 相册
+    label_singular: 相册
+    folder: source/gallery
+    path: "{{slug}}/index"
+    create: true
+    media_folder: source/img
+    public_folder: /img
+    filter:
+      field: layout
+      value: album
+    fields:
+      - label: 相册名称
+        name: title
+        widget: string
+        required: true
+      - label: 日期
+        name: date
+        widget: datetime
+        default: "{{now}}"
+      - label: 页面布局
+        name: layout
+        widget: hidden
+        default: album
+      - label: 相册描述
+        name: description
+        widget: text
+        required: false
+      - label: 图片墙
+        name: body
+        widget: markdown
+        required: true
+        default: "{% gallery %}\n\n{% endgallery %}"
+        hint: 在 gallery 标签之间插入图片即可生成瀑布流
+
+  # 相册首页：管理 galleryGroup 卡片入口
+  - name: gallery_page
+    label: 相册首页
+    files:
+      - name: index
+        label: 相册首页
+        file: source/gallery/index.md
+        fields:
+          - label: 标题
+            name: title
+            widget: string
+          - label: 页面类型
+            name: type
+            widget: hidden
+            default: gallery
+          - label: 相册卡片
+            name: body
+            widget: markdown
+            hint: 每个相册加一行：galleryGroup 名称, 描述, 链接, 封面图
