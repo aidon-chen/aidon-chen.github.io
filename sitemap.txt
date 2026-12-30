@@ -3,6 +3,7 @@ https://aidon-chen.github.io/tech-radar/index.html
 https://aidon-chen.github.io/categories/index.html
 https://aidon-chen.github.io/gallery/index.html
 https://aidon-chen.github.io/2026/07/20/github-pages-hexo-butterfly-deploy/
+https://aidon-chen.github.io/2026/12/30/google-antigravity-hong-kong/
 https://aidon-chen.github.io/2026/09/26/lakes-api-docs/
 https://aidon-chen.github.io/2026/09/19/lakes-architecture/
 https://aidon-chen.github.io/2026/11/14/lakes-cloudrun-deploy/
@@ -14,9 +15,9 @@ https://aidon-chen.github.io/2026/09/25/mp-cloudbase-pitfalls/
 https://aidon-chen.github.io/2026/10/20/mp-deploy-overview/
 https://aidon-chen.github.io/2026/08/10/mp-dev-tools-automation/
 https://aidon-chen.github.io/2026/09/05/mp-task-dispatch-state-machine/
+https://aidon-chen.github.io/2026/08/27/mp-task-dispatch-why/
 https://aidon-chen.github.io/2026/11/03/study-workbench-frontend/
 https://aidon-chen.github.io/2026/11/05/study-workbench-service-ai/
-https://aidon-chen.github.io/2026/08/27/mp-task-dispatch-why/
 https://aidon-chen.github.io/2026/10/30/teci-arm-reach-diagnosis/
 https://aidon-chen.github.io/2026/10/09/teci-embodied-inspection-overview/
 https://aidon-chen.github.io/2026/11/04/teci-iteration-workflow/
@@ -34,6 +35,9 @@ https://aidon-chen.github.io/tags/GitHub-Actions/
 https://aidon-chen.github.io/tags/%E8%87%AA%E5%8A%A8%E9%83%A8%E7%BD%B2/
 https://aidon-chen.github.io/tags/Butterfly/
 https://aidon-chen.github.io/tags/%E8%B8%A9%E5%9D%91/
+https://aidon-chen.github.io/tags/Google/
+https://aidon-chen.github.io/tags/Antigravity/
+https://aidon-chen.github.io/tags/AI-%E7%BC%96%E7%A8%8B/
 https://aidon-chen.github.io/tags/%E9%9A%8F%E7%AC%94/
 https://aidon-chen.github.io/tags/%E5%8D%9A%E5%AE%A2/
 https://aidon-chen.github.io/tags/%E6%BC%94%E7%A4%BA/
@@ -99,12 +103,13 @@ https://aidon-chen.github.io/tags/%E6%B4%BB%E5%8A%A8%E5%A4%8D%E7%9B%98/
 https://aidon-chen.github.io/tags/web/
 https://aidon-chen.github.io/tags/%E5%89%8D%E7%AB%AF%E6%A1%86%E6%9E%B6/
 https://aidon-chen.github.io/categories/%E6%95%99%E7%A8%8B/
+https://aidon-chen.github.io/categories/%E6%8E%A2%E7%B4%A2%E8%AE%B0%E5%BD%95/
 https://aidon-chen.github.io/categories/%E7%94%9F%E6%B4%BB/
 https://aidon-chen.github.io/categories/%E6%8A%80%E6%9C%AF/
 https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/
 https://aidon-chen.github.io/categories/%E5%89%8D%E7%AB%AF/
-https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E7%82%B9%E9%A4%90%E7%B3%BB%E7%BB%9F/
 https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E4%BA%91%E5%BC%80%E5%8F%91/
+https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E7%82%B9%E9%A4%90%E7%B3%BB%E7%BB%9F/
 https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E9%83%A8%E7%BD%B2/
 https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E5%B7%A5%E5%85%B7%E9%93%BE/
 https://aidon-chen.github.io/categories/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E4%BB%BB%E5%8A%A1%E6%B4%BE%E5%8F%91/
